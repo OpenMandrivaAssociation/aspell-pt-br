@@ -4,11 +4,11 @@
 
 Name:		aspell-pt-br
 Version: 	20131030_12_0
-Release: 	1
+Release: 	2
 Summary: 	The Brazilian Portuguese dictionary for Aspell.
 License: 	GPL
 Group: 		System/Internationalization
-URL: 		https://aspell.net/
+URL: 		https://ftp.gnu.org/gnu/aspell/dict/
 Source0:	ftp://ftp.gnu.org/gnu/aspell/dict/pt_BR/%{upstream_name}-%{upstream_version}.tar.bz2
 BuildArch:	noarch
 Requires:	aspell >= 0.60
